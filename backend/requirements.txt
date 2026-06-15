@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+opencv-python
+mediapipe
+numpy
+pandas
+matplotlib
+plotly
+scikit-learn
+scikit-image
+xgboost
+librosa
+joblib
+python-multipart
+sqlalchemy
+psycopg2-binary
+shap

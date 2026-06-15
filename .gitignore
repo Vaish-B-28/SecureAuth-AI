@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# Build Files
+dist/
+build/
+
+# Logs
+*.log
+
+# Datasets
+datasets/
+
+# Personal Voice Samples
+voice_test/
+
+# Temporary Audio
+temp_audio.wav
+
+# Test Media
+sample_video.mp4
+sample_video_muted.mp4
+Sus_1.mp4
+Sus_2.mp4
+Sus_3.mp4
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Latex
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
